@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频知识卡片"
+  short_description: "把抖音等视频链接转成文字稿，并按选定艺术风格生成竖版知识卡片图片"
+  default_prompt: "帮我把这个视频链接做成知识卡片"
